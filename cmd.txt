@@ -1,0 +1,28 @@
+conda activate piper
+cd ~/zhoukr/piper_sdk/piper_sdk
+bash find_all_can_port.sh
+bash can_activate.sh can0 1000000
+cd ~/zhoukr/project/piper
+python teleop_
+
+
+conda activate piper
+cd ~/zhoukr/piper_sdk/piper_sdk
+bash find_all_can_port.sh
+bash can_activate.sh piper_1_can 1000000 "3-7.1:1.0"
+bash can_activate.sh piper_2_can 1000000 "3-7.2:1.0"
+cd ~/zhoukr/project/piper
+python teleop.py
+
+
+cd ~/zhoukr/Piper_sdk_ui
+python piper_ui.py
+
+
+
+cd ~/zhoukr/piper_sdk/piper_sdk/demo/V2
+
+python /home/fourier/zhoukr/project/piper/demo/piper_set_slave.py
+
+python /home/fourier/zhoukr/project/piper/demo/piper_ctrl_disable.py
+
